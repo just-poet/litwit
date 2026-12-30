@@ -5,7 +5,7 @@ a{color:inherit;text-decoration:none}
 button{background:none;color:inherit;border:none;cursor:pointer}
 header{position:relative;isolation:isolate;overflow:hidden;background:#200623;min-height:100svh;display:grid;align-items:center;padding:115px 8% 95px}
 header{background:radial-gradient(ellipse at 71% 51%,#88376888,transparent 49%),linear-gradient(#2b1038,#190c21);--lilac:#ffc3df}
-header:before{content:'';position:absolute;width:min(43vw,81svh);aspect-ratio:878/593;right:7%;top:51%;translate:0 -50%;background:url(logo.webp) center/contain no-repeat,radial-gradient(ellipse 39% 42% at 28% 72%,#c395ff4d,transparent),radial-gradient(ellipse 30% 46% at 68% 44%,#f38ec62b,transparent);filter:drop-shadow(0 0 20px #ff9acf33);z-index:-1;animation:breathe 8s ease-in-out infinite alternate}
+header:before{content:'';position:absolute;width:min(43vw,81svh);aspect-ratio:878/593;right:7%;top:51%;translate:0 -50%;background:url(logo.webp) center/contain no-repeat;filter:drop-shadow(0 0 20px #ff9acf33) drop-shadow(-2vw 1vw 32px #c395ff40);z-index:-1;animation:breathe 8s ease-in-out infinite alternate}
 nav,footer,.brand,#links,.outline,.cta,.scroll,small{display:flex;align-items:center}
 nav{position:absolute;top:0;left:6%;width:88%;height:96px;justify-content:space-between;border-bottom:1px solid #e9d2ff15;z-index:2}
 .brand{font:34px Georgia;letter-spacing:-2px;gap:11px}
@@ -91,6 +91,6 @@ article img,#posters img{border-radius:14px}
 figure{background:#f7ddee}
 @media(max-width:800px){.brand img{width:40px}}
 @media(max-aspect-ratio:6/5){
-header:before{}
+
 header{background:radial-gradient(ellipse at 50% 76%,#692751,transparent 48%),linear-gradient(#2b1038,#190c21)}
 }
