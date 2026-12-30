@@ -9,7 +9,7 @@ header:before{content:'';position:absolute;width:min(43vw,81svh);aspect-ratio:87
 nav,footer,.brand,#links,.outline,.cta,.scroll,small{display:flex;align-items:center}
 nav{position:absolute;top:0;left:6%;width:88%;height:96px;justify-content:space-between;border-bottom:1px solid #e9d2ff15;z-index:2}
 .brand{font:34px Georgia;letter-spacing:-2px;gap:11px}
-.brand img{width:60px}
+.brand img{width:50px;border-radius:50%}
 #links{gap:3vw;position:absolute;left:50%;transform:translateX(-50%)}
 nav a,.cta{font-size:15px;transition:.3s}
 #links a{padding:12px 0;position:relative}
